@@ -28,4 +28,4 @@ Rscript hello.R
 
 ## Next Steps
 
-After completing this exercise, continue with the [Virtual Environments Guide](https://github.com/dhis2-chap/workshop_tutorial/blob/main/guides/virtual-environments.md).
+After completing this exercise, continue with the [Virtual Environments Guide](https://chap.dhis2.org/chap-modeling-platform/kigali-workshop/kigali-webinar-series/session-2/virtual-environments/).
